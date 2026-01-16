@@ -1,0 +1,160 @@
+ <!DOCTYPE html>
+<html>
+    <head> 
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mon portfolio</title>
+        <meta type="description" content ="Ceci est mon portfolio étudiant" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+        <!-- FontAwesome CDN -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <link rel="stylesheet" href="styles/styles.css" type="text/css" />
+    </head>
+    <body> 
+        <header>
+            <div class="boxed">
+                <div class="flex aligncenter space-between">
+                    <button onclick="openMenu()" class ="header-menu-mobile">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                    <a href="/" class="header-logo">
+                        <img src="img/front_end.png">
+                    </a>
+                    <ul class ="header-menu">
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/">A propos </a></li>
+                        <li><a href="/">Compétences</a></li>
+                        <li><a href="/">Réalisations</a></li>
+                        <li><a href="/">Contact</a></li>
+                    </ul> 
+
+                </div>
+            </div>
+
+        </header>
+
+        <div class="slider">
+            <img src="img/slider.png" class="slider-background"/>
+            <div class="slider-content">
+                <h1>Daniel AKONDE</h1>
+                <p>Je suis étudiant en Informatique de Gestion</p>
+
+            </div> 
+            
+        </div>
+
+        <div class="section">
+            <div class="boxed">
+                <div class="flex toColumn mCenter">
+                    <div class="w40 wm100">
+                        <h2>A propos de moi</h2>
+                    </div>
+                    <div class="w60 wm100">
+                        <p>
+                            Je m'appelle Daniel AKONDE, je suis étudiant en Informatique de Gestion à l'Ecole Nationale d'Economie Appliquée et de Management . Passionné par les technologies de l'information et le développement de solutions innovantes, je suis constamment à la recherche de nouvelles compétences et expériences pour enrichir mon parcours académique et professionnel.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+       <div class="section dark">
+             <div class="boxed text-center">
+                <h2>Découvrez mes compétences</h2>
+                    <div class="flex toColumn gap20">
+                        <div class="w25 wm100 skill">
+                            <img src="img/developement_IA.png">
+                            <h3>Developpement IA</h3>
+                        </div>
+                        <div class="w25 wm100 skill">
+                            <img src="img/front_end.png">
+                            <h3>Front-End</h3>
+                        </div>
+                        <div class="w25 wm100 skill">
+                            <img src="img/back_end.png">
+                            <h3>Back-End</h3>
+                        </div>
+                        <div class="w25 wm100 skill">
+                            <img src="img/montage_video.png">
+                            <h3>Montage Video</h3>
+                        </div>
+
+                    </div>
+            
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="boxed text-center">
+                <h2>Mes réalisations</h2>
+                <div class="flex wrap  gap20 space-between">
+                    <div class="w32 wm47 realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                            <h3>Projet 1</h3>
+                        </a>
+                    </div>
+                     <div class="w32 wm47 realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                        </a>
+                    </div>
+                     <div class="w32 wm47 realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                        </a>
+                    </div>
+                    <div class="w32 wm47 wrap realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                        </a>
+                    </div>
+                     <div class="w32 wm47 realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                        </a>
+                    </div>
+                    <div class="w32 wm47 realisation">
+                        <a href="/">
+                            <img src="img/realisation.jpg"></img>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section dark">
+            <div class="boxed text-center">
+                <h2 class="down">Contactez-moi</h2>
+                <div class="flex toColumn space-between mgap20">
+                    <div class="w32 wm100 contact">
+                        <span class="material-symbols-outlined icon">
+                            mail
+                        </span>
+                        <span class="value">E-mail</span>
+                        <span>akondedaniel27@gmail.com</span>
+
+                    </div>
+                    <div class="w32 wm100 contact">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="value">Whatsapp</span>
+                        <span>+2290197581010</span>
+
+                    </div>
+                    <div class="w32 wm100 contact">
+                        <i class="fab fa-twitter"></i>
+                        <span class="value">Twiter</span>
+                        <span>@akonde_dan16709</span>
+ 
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </body>
+
+    <script src ="js/app.js"></script>
+</html> 
