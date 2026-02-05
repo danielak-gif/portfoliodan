@@ -1,4 +1,5 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html>
     <head> 
         <meta charset="utf-8" />
@@ -21,11 +22,11 @@
                         <img src="img/front_end.png">
                     </a>
                     <ul class ="header-menu">
-                        <li><a href="/">Accueil</a></li>
-                        <li><a href="/">A propos </a></li>
-                        <li><a href="/">Compétences</a></li>
-                        <li><a href="/">Réalisations</a></li>
-                        <li><a href="/">Contact</a></li>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">A propos </a></li>
+                        <li><a href="#competences-hero">Compétences</a></li>
+                        <li><a href="#realisations">Réalisations</a></li>
+                        <li><a href="#contact-hero">Contact</a></li>
                     </ul> 
 
                 </div>
@@ -33,7 +34,8 @@
 
         </header>
 
-        <div class="slider">
+        <div class="slider" id="accueil">
+            <!-- contenu acceuil -->
             <img src="img/slider.png" class="slider-background"/>
             <div class="slider-content">
                 <h1>Daniel AKONDE</h1>
@@ -43,14 +45,15 @@
             
         </div>
 
-        <div class="section">
+        <div class="section" id="apropos">
+            <!-- contenu à propos -->
             <div class="boxed">
                 <div class="flex toColumn mCenter">
                     <div class="w40 wm100">
                         <h2>A propos de moi</h2>
                     </div>
-                    <div class="w60 wm100">
-                        <p>
+                    <div class ="w60 wm100">
+                        <p class ="modifyp">
                             Je m'appelle Daniel AKONDE, je suis étudiant en Informatique de Gestion à l'Ecole Nationale d'Economie Appliquée et de Management . Passionné par les technologies de l'information et le développement de solutions innovantes, je suis constamment à la recherche de nouvelles compétences et expériences pour enrichir mon parcours académique et professionnel.
                         </p>
                     </div>
@@ -59,9 +62,16 @@
 
         </div>
 
-       <div class="section dark">
-             <div class="boxed text-center">
+       <div class="section dark" id="competences-hero">
+            <!-- contenu compétences -->
+            <div class="slider-contenu">
                 <h2>Découvrez mes compétences</h2>
+            </div>
+        </div>
+
+        <!-- Blocs de compétences en dessous -->
+        <div class="section" id="competences-blocs">
+            <div class="boxed text-center">
                     <div class="flex toColumn gap20">
                         <div class="w25 wm100 skill">
                             <img src="img/developement_IA.png">
@@ -79,43 +89,42 @@
                             <img src="img/montage_video.png">
                             <h3>Montage Video</h3>
                         </div>
-
                     </div>
-            
             </div>
         </div>
         
-        <div class="section">
+        <div class="section" id="realisations">
+            <!-- contenu réalisations -->
             <div class="boxed text-center">
                 <h2>Mes réalisations</h2>
                 <div class="flex wrap  gap20 space-between">
-                    <div class="w32 wm47 realisation">
+                    <div class="w32 wm43 realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                             <h3>Projet 1</h3>
                         </a>
                     </div>
-                     <div class="w32 wm47 realisation">
+                     <div class="w32 wm43 realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                         </a>
                     </div>
-                     <div class="w32 wm47 realisation">
+                     <div class="w32 wm43 realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                         </a>
                     </div>
-                    <div class="w32 wm47 wrap realisation">
+                    <div class="w32 wm43 wrap realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                         </a>
                     </div>
-                     <div class="w32 wm47 realisation">
+                     <div class="w32 wm43 realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                         </a>
                     </div>
-                    <div class="w32 wm47 realisation">
+                    <div class="w32 wm43 realisation">
                         <a href="/">
                             <img src="img/realisation.jpg"></img>
                         </a>
@@ -126,33 +135,38 @@
             </div>
         </div>
 
-        <div class="section dark">
-            <div class="boxed text-center">
+        <div class="section dark" id="contact-hero">
+            <!-- contenu contact -->
+            <div class="slider-contenu">
                 <h2 class="down">Contactez-moi</h2>
-                <div class="flex toColumn space-between mgap20">
+            </div>
+        </div>
+
+            <!-- Blocs de contact en dessous -->
+        <div class="section" id="contact-blocs"> 
+            <div class="boxed text-center">
+                <div class="flex toColumn space-between mgap20 ">
                     <div class="w32 wm100 contact">
-                        <span class="material-symbols-outlined icon">
+                        <span class="material-symbols-outlined icon mail">
                             mail
                         </span>
                         <span class="value">E-mail</span>
                         <span>akondedaniel27@gmail.com</span>
-
                     </div>
                     <div class="w32 wm100 contact">
-                        <i class="fab fa-whatsapp"></i>
+                        <i class="fab fa-whatsapp whatsapp"></i>
                         <span class="value">Whatsapp</span>
                         <span>+2290197581010</span>
-
                     </div>
                     <div class="w32 wm100 contact">
-                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-twitter twitter"></i>
                         <span class="value">Twiter</span>
                         <span>@akonde_dan16709</span>
- 
                     </div>
                 </div>
             </div>
         </div>
+        
 
     </body>
 
